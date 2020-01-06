@@ -26,11 +26,11 @@ SMACSS (pronounced “smacks”) is more style guide than rigid framework.
 At the very core of SMACSS is categorization. By categorizing CSS rules, we begin to see patterns and can define better practices around each of these patterns.
 
 There are five types of categories:
-Base 
-Layout
-Module
-State
-Theme
+Base, 
+Layout,
+Module,
+State,
+Theme,
 
 The overall purpose for me to remember was that this helps organize my css so if I want to change something I can 
 pinpoint where to look for the part of CSS instead of combing over 200 lines of css to find what I want to change.
