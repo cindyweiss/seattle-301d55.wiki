@@ -1,3 +1,4 @@
+https://github.com/cindyweiss/seattle-301d55/wiki/Read:-01---SMACSS-and-Responsive-Web-Design
 
 What is Responsive Web Design:
 
