@@ -1,3 +1,5 @@
+https://github.com/cindyweiss/seattle-301d55/wiki/Read:-02---%22why-to-pair-program%22-for-the-shy-person-who-hates-being-put-on-the-spot
+
 ## What is Pair Programming?
 Pair programming is when two developers work together but on one machine. One dev is the "driver" and one dev is the "navigator". The driver is the one who actually types on the keys while the navigator speaks to the driver to convey in english what needs to happen.
 
