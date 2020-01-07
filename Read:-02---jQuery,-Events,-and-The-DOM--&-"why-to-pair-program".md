@@ -1,7 +1,7 @@
 ## What is Pair Programming?
 Pair programming is when two developers work together but on one machine. One dev is the "driver" and one dev is the "navigator". The driver is the one who actually types on the keys while the navigator speaks to the driver to convey in english what needs to happen.
 
-## Why is pair programming better in the work environment?
+## Why is pair programming used in the work environment?
 Companies like to use pair programming so that the code is known by more than one person. It ensures that if that person is out the code can still be worked on.
 
 ## What are the other advantages of Pair Programming? (answers taken from code fellows article "6 reasons for pair programming")
