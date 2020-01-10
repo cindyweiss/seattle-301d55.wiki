@@ -2,7 +2,7 @@
 
 
 
-##  First of all, we need to create a JavaScript file. Let's name it server.js:
+#   First of all, we need to create a JavaScript file. Let's name it server.js:
 
 # in terminal: server.js var http = require("http");
 
