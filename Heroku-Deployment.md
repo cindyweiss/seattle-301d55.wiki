@@ -1,5 +1,7 @@
 
 
+# STEP BY STEP INSTRUCTIONS
+
 
 
 #   First of all, we need to create a JavaScript file. Let's name it server.js:
