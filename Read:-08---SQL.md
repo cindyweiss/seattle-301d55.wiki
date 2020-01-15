@@ -60,14 +60,3 @@ WHERE column operator value
       AND (... OR ...)
       ...	      Select only certain data from a table.	SELECT * FROM Persons WHERE sex='female'
  
-### Operators
-Operator	Description
-=	    Equal
-<>	    Not equal
->	    Greater than
-<	    Less than
->=	    Greater than or equal
-<=	    Less than or equal
-BETWEEN	    Between an inclusive range
-LIKE	    Search for a pattern.
-A "%" sign can be used to define wildcards (missing letters in the pattern) both before and after the pattern.
